@@ -6,3 +6,7 @@
 	path = misc/mvggd
 	url = https://github.com/bhanson10/mvggd.git
 	ignore = all
+[submodule "misc/plot_gaussian_ellipsoid"]
+	path = misc/plot_gaussian_ellipsoid
+	url = https://github.com/bhanson10/plot_gaussian_ellipsoid.git
+	ignore = all
