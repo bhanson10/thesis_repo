@@ -2,3 +2,7 @@
 	path = misc/mvggd
 	url = https://github.com/bhanson10/mvggd.git
 	ignore = all
+[submodule "misc/plot_corner_pdf"]
+	path = misc/plot_corner_pdf
+	url = https://github.com/bhanson10/plot_corner_pdf.git
+	ignore = all
