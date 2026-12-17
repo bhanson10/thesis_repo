@@ -10,3 +10,7 @@
 	path = misc/plot_gaussian_ellipsoid
 	url = https://github.com/bhanson10/plot_gaussian_ellipsoid.git
 	ignore = all
+[submodule "misc/plot_nongaussian_surface"]
+	path = misc/plot_nongaussian_surface
+	url = https://github.com/bhanson10/plot_nongaussian_surface.git
+	ignore = all
