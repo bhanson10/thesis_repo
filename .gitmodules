@@ -1,3 +1,4 @@
 [submodule "misc/mvggd"]
 	path = misc/mvggd
 	url = https://github.com/bhanson10/mvggd.git
+	ignore = all
