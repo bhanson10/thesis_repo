@@ -22,3 +22,7 @@
 	path = misc/mvggdaf
 	url = https://github.com/bhanson10/mvggdaf.git
 	ignore = all
+[submodule "misc/mssp"]
+	path = misc/mssp
+	url = https://github.com/bhanson10/mssp.git
+	ignore = all
