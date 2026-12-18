@@ -18,3 +18,7 @@
 	path = misc/CUT
 	url = https://github.com/bhanson10/CUT.git
 	ignore = all
+[submodule "misc/mvggdaf"]
+	path = misc/mvggdaf
+	url = https://github.com/bhanson10/mvggdaf.git
+	ignore = all
